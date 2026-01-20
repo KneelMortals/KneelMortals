@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @KneelMortals
 - 👀 I’m interested in coading
-- 🌱 I’m currently learning c programming
-- 💞️ I’m looking to collaborate on c programming
+- 🌱 I've some experience in c,JAVA,python and c++
 - 📫 How to reach me https://www.instagram.com/kneel_mortals/?utm_source=ig_web_button_share_sheet
 - 😄 Pronouns: he,him,his
 - ⚡ Fun fact: i am a nihilist
